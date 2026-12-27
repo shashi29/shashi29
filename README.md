@@ -16,10 +16,7 @@ I design and build GenAI systems that have to hold up on real documents: retriev
 | Project | What it does |
 |---|---|
 | [sop-harness](https://shashi29.github.io/sop-harness/) | Makes an AI agent follow a written procedure, with each step checked in code (work in progress) |
-| [nl-db-query-system](https://github.com/shashi29/nl-db-query-system) | Turns natural language questions into MongoDB and ClickHouse queries, with API and CLI |
-| [embedding_service](https://github.com/shashi29/embedding_service) | Multi-worker FastAPI service for text embeddings, with metrics and load testing |
-| [inteview-review](https://github.com/shashi29/inteview-review) | Transcribes interview audio and produces a structured review |
-| [investment-rag](https://github.com/shashi29/investment-rag) | Market data collection from Yahoo Finance and Alpha Vantage for a RAG system |
+| [Strela Challenge](https://www.kaggle.com/competitions/strela-challenge) | Kaggle competition I am working on: forecasting 15-minute price moves from anonymised live trading data (in progress, code private while it runs) |
 
 ## Tools I use
 
